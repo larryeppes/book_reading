@@ -45,6 +45,7 @@
   - MO笔记
 - lecture notes
   - Force-Free Magnetic Fields - aka eigenfunctions of the curl operator, Kirk T. McDonald
+  - MATH 649B Nonstandard Analysis
 - articles
   - The irrational of certain infinite series
   - On the irrationality of certain Ahmes series
