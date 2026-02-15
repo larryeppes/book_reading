@@ -3613,10 +3613,10 @@ The Backet Equation
 
 \begin_layout Standard
 研究丢番图方程
-\begin_inset Formula $x^{2}+k=y^{3},$
+\begin_inset Formula $x^{2}+k=y^{3}$
 \end_inset
 
-其中
+, 其中
 \begin_inset Formula $k\in\ZZ\setminus\left\{ 0\right\} $
 \end_inset
 
